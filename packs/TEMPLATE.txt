@@ -1,0 +1,28 @@
+TITLE: Charlotte's Web, Chapters 1-3
+SUBJECT: reading
+CATEGORY: book
+GRADE: 5
+// CATEGORY can be: book, social, ela   (or SUBJECT: science)
+// Lines starting with // are ignored.
+
+== GROUP: Chapter 1
+Q: Why does Fern run outside before breakfast?
+A: Her father is going to kill the runt pig.
+W: She wants to feed the chickens | She is late for school | She lost her shoes
+E: Fern finds out the runt will be killed and rushes to save him.
+T: Detail
+
+Q: How would you describe Fern in Chapter 1?
+A: caring and brave enough to speak up
+W: shy and quiet | lazy | mean to animals
+T: Character
+
+== PASSAGE: My Own Short Passage | Information text
+Write a passage here. A blank line starts a new paragraph.
+
+The questions below will be shown beside the passage.
+
+Q: What is the main idea?
+A: the right answer
+W: wrong answer 1 | wrong answer 2 | wrong answer 3
+E: Why the answer is right (shown after a mistake).
